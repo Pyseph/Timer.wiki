@@ -36,7 +36,7 @@ Yields the thread this was called from until the ``TimerObject`` stops running.
 Returns it's state and the time it yielded for in total.
 
 ### [TimerObject]():Pause()
-Pauses the TimerObject.
+Pauses the ``TimerObject``.
 
 ### [TimerObject]():Resume()
 Resumes the ``TimerObject``. Throws an error if the ``TimerObject``'s state is not ``Paused``.

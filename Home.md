@@ -1,14 +1,14 @@
 # Timer API
 ---
 ### _[StateEnums]_ [Timer]():GetEnums()
-Returns all of the StateEnums used for comparing the state of a TimerObject.
+Returns all of the ``StateEnum``s used for comparing the state of a ``TimerObject``.
 The current states are as follow:
-* ``Running`` - When the TimerObject is active and running.
-* ``Paused`` - When the TimerObject is paused, I.e in a suspended state. This is the starting state.
-* ``Finished`` - Only used in :On[State] method. Describes that the TimerObject has just finished running.
-* ``Stopped`` - When the TimerObject was manually stopped through a script.
-* ``Dead`` - When the TimerObject has finished running.
-* ``Died`` - Alias for Dead.
+* ``Running`` - When the ``TimerObject`` is active and running.
+* ``Paused`` - When the ``TimerObject`` is paused, I.e in a suspended state. This is the starting state.
+* ``Finished`` - Only used in ``:On[State]`` method. Describes that the ``TimerObject`` has just finished running.
+* ``Stopped`` - When the ``TimerObject`` was manually stopped through a script.
+* ``Dead`` - When the ``TimerObject`` has finished running.
+* ``Died`` - Alias for ``Dead``.
 
 ### _[TimerObject]()_ [Timer]().new(number Lifetime)
 Creates a new ``TimerObject``, with Lifetime being the initial lifetime of the ``TimerObject``.
